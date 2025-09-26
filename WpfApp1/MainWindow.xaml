@@ -1,0 +1,30 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kalkulator Paliwa" Height="450" Width="500"
+        WindowStartupLocation="CenterScreen" Background="#f0f2f5">
+    <Grid Margin="20">
+        <Border BorderBrush="#333" BorderThickness="2" CornerRadius="10" Padding="15" Background="White" >
+            <StackPanel>
+                <TextBlock Text="Kalkulacja kosztu przejazdu" FontSize="26" FontWeight="Bold" Margin="0 0 0 20" HorizontalAlignment="Center"/>
+
+                <TextBlock Text="Rodzaj paliwa:" FontSize="16" Margin="0 0 0 5"/>
+                <StackPanel Orientation="Horizontal" Margin="0 0 0 15">
+                    <RadioButton x:Name="Benzyna" Content="Benzyna" Margin="0 0 15 0"/>
+                    <RadioButton x:Name="Olej" Content="Olej napędowy" Margin="0 0 15 0"/>
+                    <RadioButton x:Name="Gaz" Content="Gaz"/>
+                </StackPanel>
+
+                <TextBlock Text="Dystans (km):" FontSize="16" Margin="0 0 0 5"/>
+                <TextBox x:Name="Dystans" Width="200" Margin="0 0 0 15"/>
+
+                <TextBlock Text="Spalanie (l/100 km):" FontSize="16" Margin="0 0 0 5"/>
+                <TextBox x:Name="Spalanie" Width="200" Margin="0 0 0 20"/>
+
+                <Button x:Name="Oblicz" Content="Oblicz koszt" Width="150" Height="35" Background="#007ACC" Foreground="White" FontWeight="Bold" HorizontalAlignment="Left" Click="Oblicz_Click" />
+
+                <TextBlock x:Name="Spalanie_calk" FontSize="18" FontWeight="SemiBold" Foreground="#333" Margin="0 20 0 0" Text="Koszt przejazdu:"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
